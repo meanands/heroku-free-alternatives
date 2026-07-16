@@ -8,6 +8,7 @@ Free tier of Heroku Dynos, Postgres and Data for Redis will no longer be availab
 | [argonaut.dev](https://www.argonaut.dev/) | Deploy apps and infrastructure on your cloud in minutes. Support for custom and third-party app deployments on Kubernetes and Lambda environments. |
 | [cockroachlabs.cloud](https://cockroachlabs.cloud/) | Database - CockroachDB Serverless is a next-generation PostgreSQL, with consumption-based, truly elastic scaling and pricing. It has a free tier and no credit card is needed for signing up. |
 | [cloud66.com](https://www.cloud66.com/) | Cloud 66 gives you everything you need to build, deploy and grow your applications on any cloud, without the headache of the "server stuff" |
+| [cloud.dada-tuda.ru](https://cloud.dada-tuda.ru/?utm_source=awesome_heroku_alt) | Git-push PaaS for Next.js, FastAPI, static sites and Docker with ruble-native billing, built for Russian developers whose foreign cards get declined. Free tier: 1 app, 1 database, 1GB storage, 1 custom domain. |
 | [dokku.com](https://dokku.com/) | An open source PAAS alternative to Heroku. |
 | [domcloud.co](https://domcloud.co/) | It's like those modern hosting platforms, but for the old school. |
 | [koyeb.com](https://www.koyeb.com) | For deploying full stack apps and APIs globally. Enjoy high-end performance thanks to fully automated deployments to BareMetal servers and our built-in edge network. |
